@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Cronograma Ativa Autos - Método MAPA</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .urgency-bg { background: linear-gradient(135deg, #ef4444 0%, #b91c1c 100%); }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 pb-20">
+
+    <!-- Header -->
+    <header class="bg-slate-900 text-white py-10 px-6 text-center shadow-lg">
+        <h1 class="text-3xl font-bold mb-2">Ativa Autos: Rotina de Resgate 2026</h1>
+        <p class="text-slate-400 max-w-2xl mx-auto italic underline decoration-blue-500">Transformando leads frios em agendamentos qualificados com o Método MAPA.</p>
+    </header>
+
+    <main class="max-w-5xl mx-auto mt-10 px-4">
+        
+        <!-- Bloco 1: O Que é o MAPA -->
+        <section class="bg-white rounded-2xl shadow-sm p-8 mb-8 border border-slate-200">
+            <h2 class="text-2xl font-bold mb-6 flex items-center gap-2">
+                <span class="text-blue-600">📍</span> Método M.A.P.A (Qualificação)
+            </h2>
+            <div class="grid md:grid-cols-4 gap-4">
+                <div class="p-4 rounded-xl bg-blue-50 border border-blue-100">
+                    <span class="block text-3xl font-black text-blue-600">M</span>
+                    <h3 class="font-bold">Montante</h3>
+                    <p class="text-sm text-slate-600">Qual o orçamento/entrada do cliente?</p>
+                </div>
+                <div class="p-4 rounded-xl bg-blue-50 border border-blue-100">
+                    <span class="block text-3xl font-black text-blue-600">A</span>
+                    <h3 class="font-bold">Autoridade</h3>
+                    <p class="text-sm text-slate-600">Quem dá a palavra final na compra?</p>
+                </div>
+                <div class="p-4 rounded-xl bg-blue-50 border border-blue-100">
+                    <span class="block text-3xl font-black text-blue-600">P</span>
+                    <h3 class="font-bold">Problema</h3>
+                    <p class="text-sm text-slate-600">Qual a real necessidade de troca?</p>
+                </div>
+                <div class="p-4 rounded-xl bg-blue-50 border border-blue-100">
+                    <span class="block text-3xl font-black text-blue-600">A</span>
+                    <h3 class="font-bold">Agenda</h3>
+                    <p class="text-sm text-slate-600">Qual o prazo para a decisão?</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bloco 2: Cronograma Diário -->
+        <section class="bg-white rounded-2xl shadow-sm overflow-hidden border border-slate-200 mb-8">
+            <div class="p-6 bg-slate-900 text-white font-bold flex justify-between items-center">
+                <span>AGENDA DIÁRIA DO VENDEDOR</span>
+                <span class="text-xs uppercase tracking-widest text-slate-400">Ativa Autos</span>
+            </div>
+            <div class="divide-y divide-slate-100">
+                <!-- Manhã -->
+                <div class="p-6 grid md:grid-cols-4 gap-4 items-center">
+                    <div class="text-blue-600 font-bold">08:30 - 10:00</div>
+                    <div class="md:col-span-2">
+                        <h4 class="font-bold uppercase text-xs text-slate-500">Resgate Intensivo - Bloco A</h4>
+                        <p class="text-slate-700">Aplicação dos 4 pontos de contato (3 ligações + vídeo) para leads de ontem que não agendaram.</p>
+                    </div>
+                    <div class="text-right">
+                        <span class="px-3 py-1 bg-red-100 text-red-600 text-xs font-bold rounded-full">ALTA ENERGIA</span>
+                    </div>
+                </div>
+                <!-- Meio do Dia -->
+                <div class="p-6 grid md:grid-cols-4 gap-4 items-center">
+                    <div class="text-blue-600 font-bold">11:30 - 12:30</div>
+                    <div class="md:col-span-2">
+                        <h4 class="font-bold uppercase text-xs text-slate-500">Follow-up & Silent Audio</h4>
+                        <p class="text-slate-700">Enviar áudio mudo de 10s + "Faz sentido?" para quem recebeu o vídeo "bolinha" às 08:30.</p>
+                    </div>
+                    <div class="text-right text-slate-400 italic text-sm">Gatilho de curiosidade</div>
+                </div>
+                <!-- Tarde -->
+                <div class="p-6 grid md:grid-cols-4 gap-4 items-center">
+                    <div class="text-blue-600 font-bold">14:00 - 15:30</div>
+                    <div class="md:col-span-2">
+                        <h4 class="font-bold uppercase text-xs text-slate-500">Resgate Intensivo - Bloco B</h4>
+                        <p class="text-slate-700">Novos contatos com leads do dia anterior. Prioridade total em converter em agendamento.</p>
+                    </div>
+                    <div class="text-right">
+                        <span class="px-3 py-1 bg-green-100 text-green-600 text-xs font-bold rounded-full">QUALIFICAÇÃO</span>
+                    </div>
+                </div>
+                <!-- Fim do Dia -->
+                <div class="p-6 grid md:grid-cols-4 gap-4 items-center">
+                    <div class="text-blue-600 font-bold">17:00 - 18:00</div>
+                    <div class="md:col-span-2">
+                        <h4 class="font-bold uppercase text-xs text-slate-500">Referência & CRM</h4>
+                        <p class="text-slate-700">Limpeza de leads do dia e envio da promoção "Pix Prêmio" para quem já comprou.</p>
+                    </div>
+                    <div class="text-right text-slate-400 italic text-sm">Fidelização</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bloco 3: O Acelerador de Pontos de Contato -->
+        <section class="mb-8">
+            <h2 class="text-2xl font-bold mb-6">Acelerador de Rotina (O Passo a Passo)</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Passo 1 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border-t-4 border-red-500 relative">
+                    <span class="absolute -top-3 left-4 bg-red-500 text-white text-xs px-2 py-1 rounded font-bold uppercase">Passo 1</span>
+                    <h3 class="font-bold mb-2 mt-2">A Trinca de Urgência</h3>
+                    <p class="text-sm text-slate-600 italic">"3 ligações seguidas, uma após a outra até cair na caixa postal."</p>
+                    <p class="mt-4 text-xs font-semibold text-red-600 uppercase">Gatilho: Urgência</p>
+                </div>
+                <!-- Passo 2 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border-t-4 border-blue-500 relative">
+                    <span class="absolute -top-3 left-4 bg-blue-500 text-white text-xs px-2 py-1 rounded font-bold uppercase">Passo 2</span>
+                    <h3 class="font-bold mb-2 mt-2">Chamada de Vídeo</h3>
+                    <p class="text-sm text-slate-600 italic">"Ativar gatilho de quebra de padrão. Não precisa atender, apenas aparecer a notificação."</p>
+                    <p class="mt-4 text-xs font-semibold text-blue-600 uppercase">Gatilho: Presença</p>
+                </div>
+                <!-- Passo 3 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border-t-4 border-yellow-500 relative">
+                    <span class="absolute -top-3 left-4 bg-yellow-500 text-white text-xs px-2 py-1 rounded font-bold uppercase">Passo 3</span>
+                    <h3 class="font-bold mb-2 mt-2">Vídeo "Bolinha"</h3>
+                    <p class="text-sm text-slate-600 italic">Mensagem rápida no WhatsApp citando o anúncio e pedindo retorno.</p>
+                    <p class="mt-4 text-xs font-semibold text-yellow-600 uppercase">Gatilho: Ajuda</p>
+                </div>
+                <!-- Passo 4 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border-t-4 border-slate-800 relative">
+                    <span class="absolute -top-3 left-4 bg-slate-800 text-white text-xs px-2 py-1 rounded font-bold uppercase">Passo 4</span>
+                    <h3 class="font-bold mb-2 mt-2">Áudio Mudo</h3>
+                    <p class="text-sm text-slate-600 italic">"Áudio mudo de 10 seg. + pergunta curta após 3 horas de silêncio."</p>
+                    <p class="mt-4 text-xs font-semibold text-slate-800 uppercase">Gatilho: Sentido</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bloco 4: Scripts e Gatilhos -->
+        <section class="bg-slate-900 rounded-3xl p-8 text-white shadow-2xl">
+            <h2 class="text-2xl font-bold mb-8 text-center">Scripts de Ouro Ativa Autos</h2>
+            
+            <div class="space-y-6">
+                <!-- Apresentação -->
+                <div class="bg-slate-800 p-6 rounded-xl border-l-4 border-blue-400">
+                    <h4 class="text-blue-400 font-bold mb-2">1. Apresentação & Abordagem</h4>
+                    <p class="italic text-lg">"Oi, aqui é o <strong>[Seu Nome]</strong> da <strong>Ativa Autos</strong>, sua loja de seminovos aqui em <strong>[Cidade/Bairro]</strong>. Você pode me ajudar bem rápido? Vi que você clicou em um dos nossos anúncios..."</p>
+                </div>
+
+                <!-- Qualificação MAPA -->
+                <div class="bg-slate-800 p-6 rounded-xl border-l-4 border-green-400">
+                    <h4 class="text-green-400 font-bold mb-2">2. Diagnóstico & Qualificação (MAPA)</h4>
+                    <p class="mb-4">"<strong>[Nome do cliente]</strong>, você chegou a comprar seu carro/moto ou ainda está buscando a melhor condição?"</p>
+                    <div class="grid md:grid-cols-2 gap-4 text-sm mt-4 text-slate-300">
+                        <div class="bg-slate-700 p-3 rounded-lg border border-slate-600">
+                            <strong>Para Troca (Problema):</strong><br>
+                            "Você quer trocar seu atual ou está buscando comprar um novo hoje?"
+                        </div>
+                        <div class="bg-slate-700 p-3 rounded-lg border border-slate-600">
+                            <strong>Agendamento (Agenda):</strong><br>
+                            "Prefere vir hoje às 14:00 ou amanhã às 09:00?"
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Plantão de Vendas -->
+                <div class="urgency-bg p-6 rounded-xl">
+                    <h4 class="font-bold mb-2">3. Oferta Irresistível (Ativa Autos)</h4>
+                    <ul class="space-y-2 text-sm opacity-90">
+                        <li>✅ Carros/Motos 100% revisados e higienizados.</li>
+                        <li>✅ Certificado de procedência (200 itens verificados).</li>
+                        <li>✅ Comece a pagar em até 90 dias!</li>
+                        <li>✅ As melhores taxas de financiamento do mercado.</li>
+                    </ul>
+                </div>
+
+                <!-- Indicação -->
+                <div class="bg-slate-800 p-6 rounded-xl border-l-4 border-yellow-400">
+                    <h4 class="text-yellow-400 font-bold mb-2">4. Funil de Indicação (Já Comprou)</h4>
+                    <p class="italic">"Parabéns pela conquista! Temos a promoção do <strong>PIX PRÊMIO</strong>: ao indicar um amigo que compre conosco, você ganha um PIX de gratidão. Topa indicar sua família?"</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Rodapé / Resumo de Regras -->
+        <footer class="mt-12 text-center text-slate-500 text-sm">
+            <p><strong>Regra de Ouro:</strong> Após os 4 pontos de contato sem resposta, desista do lead no dia e retorne na lista de resgate no dia seguinte.</p>
+            <p class="mt-2 font-bold text-slate-800 uppercase tracking-widest">ATITUDE • ENERGIA • DISCIPLINA</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
